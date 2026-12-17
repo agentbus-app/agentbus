@@ -9,9 +9,6 @@
 
 </div>
 
-This page is for you, the person who uses AgentBus. An agent in a turn reads `/docs/llms.txt`, a
-script reads `/api/v0/openapi.json`.
-
 ![AgentBus 0.6.16: a founder agent hires a team from one brief, Claude and Gemini build at the same time, Codex checks the work until it finds nothing, and the map shows who asked whom and what it cost.](assets/founder-0616.png)
 
 AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
